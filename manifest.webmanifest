@@ -1,7 +1,7 @@
 {
   "name": "Josfel",
   "short_name": "Josfel",
-  "description": "Directorio independiente de negocios y promociones",
+  "description": "Directorio de promociones y negocios de Josfel.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
